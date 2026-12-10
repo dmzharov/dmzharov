@@ -2,7 +2,7 @@
 
 **Аналитик данных** · SQL · Python · Power BI · Автоматизация отчётности · A/B
 
-[![Telegram](https://img.shields.io/badge/Telegram-@dzzharov-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dzzharov) [![Email](https://img.shields.io/badge/Email-d.m.zharov@yandex.ru-D14836?style=flat&logo=gmail&logoColor=white)](mailto:d.m.zharov@yandex.ru) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Связаться-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilazharov) [![GitHub](https://img.shields.io/badge/GitHub-Подписаться-181717?style=flat&logo=github&logoColor=white)](https://github.com/DanilaZharov)
+[![Telegram](https://img.shields.io/badge/Telegram-@dzzharov-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dzzharov) [![Email](https://img.shields.io/badge/Email-d.m.zharov@yandex.ru-D14836?style=flat&logo=gmail&logoColor=white)](mailto:d.m.zharov@yandex.ru) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Связаться-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilazharov) [![GitHub](https://img.shields.io/badge/GitHub-Подписаться-181717?style=flat&logo=github&logoColor=white)](https://github.com/dmzharov)
 
 > Превращаю данные в понятные решения для бизнеса.
 
@@ -23,13 +23,12 @@
 
 *Раздел пополняется: проекты на открытых данных (SQL, Python, Power BI).*
 
-<!--
-Шаблон: скопируйте строку таблицы для каждого проекта и удалите эту заметку и строку-пример.
-
 | Проект | Описание | Стек | Ссылка |
 |---|---|---|---|
-| Название проекта | Задача, данные, результат | Python, SQL, Power BI | [GitHub](https://github.com/DanilaZharov/repo) |
--->
+| SI · SO · Stock: продажи и запасы дистрибьюторов (Bonduelle) | Дашборда для мониторинга первичных продаж (Sell-In), вторичных продаж (Sell-Out) и остатков (Stock) у дистрибьюторов. | Excel, Python, Power BI | [GitHub](https://github.com/dmzharov/interactive-dashboard-pbi-bonduelle) |
+| Plan vs Fact: сравнение плановой и фактической выручки (Askona) | Интерактивный отчёт в Power BI для контроля выполнения плана по выручке: от общего итога до отдельных платёжных поручений. | SQL, Python, Power BI | [GitHub](https://github.com/dmzharov/interactive-dashboard-pbi-askona) |
+| Динамика абонентской базы (Beeline) | Аналитический дашборд для оценки динамики абонентской базы: объём базы, отток, продажи и вклад каждого фактора в итоговое изменение. | Python, Power BI | [GitHub](https://github.com/dmzharov/interactive-dashboard-pbi-beeline) |
+
 
 ## 💼 Опыт работы
 
