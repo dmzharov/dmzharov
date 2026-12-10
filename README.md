@@ -1,6 +1,6 @@
-# Здравствуйте 👋 Я Данила Жаров
+# Приветствую 👋 Я Данила Жаров
 
-**Аналитик данных** · SQL · Python · Power BI · Анализ продаж · Автоматизация отчётности
+**Аналитик данных** · SQL · Python · Power BI · Автоматизация отчётности · A/B
 
 [![Telegram](https://img.shields.io/badge/Telegram-@dzzharov-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dzzharov) [![Email](https://img.shields.io/badge/Email-d.m.zharov@yandex.ru-D14836?style=flat&logo=gmail&logoColor=white)](mailto:d.m.zharov@yandex.ru) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Связаться-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilazharov) [![GitHub](https://img.shields.io/badge/GitHub-Подписаться-181717?style=flat&logo=github&logoColor=white)](https://github.com/DanilaZharov)
 
@@ -52,8 +52,4 @@
 
 ## 🌐 Контакты
 
-[![Telegram](https://img.shields.io/badge/Telegram-написать-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dzzharov) [![Email](https://img.shields.io/badge/Email-написать-D14836?style=flat&logo=gmail&logoColor=white)](mailto:d.m.zharov@yandex.ru) [![LinkedIn](https://img.shields.io/badge/LinkedIn-профиль-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilazharov) [![GitHub](https://img.shields.io/badge/GitHub-профиль-181717?style=flat&logo=github&logoColor=white)](https://github.com/DanilaZharov)
-
----
-
-⚡ *Языки: русский — родной, английский — B2*
+[![Telegram](https://img.shields.io/badge/Telegram-написать-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dzzharov) [![Email](https://img.shields.io/badge/Email-написать-D14836?style=flat&logo=gmail&logoColor=white)](mailto:d.m.zharov@yandex.ru) [![LinkedIn](https://img.shields.io/badge/LinkedIn-профиль-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilazharov) [![GitHub](https://img.shields.io/badge/GitHub-профиль-181717?style=flat&logo=github&logoColor=white)](https://github.com/dmzharov)
